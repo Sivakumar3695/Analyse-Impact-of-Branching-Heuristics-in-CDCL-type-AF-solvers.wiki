@@ -1,3 +1,5 @@
+
+***
 Welcome to the New-Random-Model-D-n-p-q wiki!
 
 This project is based on **The New Random model D(n,p,q)** introduced in [this paper](https://www.ijcai.org/Proceedings/2017/0071.pdf).
