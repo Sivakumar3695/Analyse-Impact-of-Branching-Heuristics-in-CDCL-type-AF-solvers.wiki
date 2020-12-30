@@ -21,3 +21,5 @@ Extension computation for various values of n (=256,512) and p (= 0.181, 0.331, 
 Also, the project validates the output of SAT-based solver and custom solver by checking the instances computed by the two solvers. Extension computed will not be valid if either of the following is True: `SAT-based solver computes no extension and Custom solver computes an extension` or `SAT-based solver computes an extension and Custom solver computes no extension`. One can validate the outputs in this regard, however, no such invalid extension occurred.
 
 Although MiniSAT is one of the best SAT solvers, the custom solver seems to work better than it. The reason for this might be because of the lack of custom branching heuristics in MiniSAT solver _(where VSIDS branching heuristic is used)_ and the use of BRmcha [most-constrained-hostile-argument] in the custom solver. The project will be extended in further works by using custom branching heuristics for SAT solver to gain further insights about the two solvers and their performance.
+
+Note: **_satispy_** python package available for computing SAT solver is used in this project
