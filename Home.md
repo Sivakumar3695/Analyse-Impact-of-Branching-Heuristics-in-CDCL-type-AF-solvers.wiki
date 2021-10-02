@@ -16,7 +16,7 @@ This project compared the performance of the MiniSat with the following branchin
 3. a new branching technique - AROFS - Attack Relation Occurrence Factor Summation
 
 
-As an initial performance measure, the time taken to compute admissible set using the MiniSat solver with above 3 branching for the same graph instance is compared for various values of n, p and q.
+As an initial performance measure, the time taken to compute the admissible set using the MiniSat solver with the above three branching for the same graph instance is compared for various values of n, p and q.
 
 _**Sample graph output for the average value of 25 graph instances for n=512, p = 0.75 is shown below:**_
 
